@@ -1,0 +1,13 @@
+schema_version: 6
+checkpoint_directory: _checkpoints/marketgpt_100m_jax/jpm/checkpoints
+checkpoint_step: 320000
+num_windows_per_date: 100
+num_rollouts_per_window: 1
+num_messages_per_rollout: 500
+window_seed: 42
+generation_seed: 42
+rollout_l2_levels: 10
+reference_selection: selection_head
+field_masking: true
+selection_head_checkpoint_directory: _checkpoints/marketgpt_100m_jax/jpm/selection_head
+selection_head_checkpoint_step: 698880

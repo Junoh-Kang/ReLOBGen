@@ -1,0 +1,13 @@
+schema_version: 1
+backbone:
+  checkpoint_directory: _checkpoints/marketgpt_100m_jax/jpm/checkpoints
+  checkpoint_step: 320000
+selection_head: {}
+training:
+  max_train_samples: 698880
+runtime:
+  num_devices: 1
+wandb:
+  directory: _checkpoints/marketgpt_100m_jax/jpm/selection_wandb
+checkpoint:
+  directory: _checkpoints/marketgpt_100m_jax/jpm/selection_head

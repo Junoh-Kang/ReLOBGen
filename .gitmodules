@@ -1,0 +1,12 @@
+[submodule "third_party/AlphaTrade"]
+	path = third_party/AlphaTrade
+	url = https://github.com/Junoh-Kang/AlphaTrade.git
+	branch = relobgen
+[submodule "third_party/lob_bench"]
+	path = third_party/lob_bench
+	url = https://github.com/Junoh-Kang/lob_bench.git
+	branch = relobgen
+[submodule "third_party/MarketGPT"]
+	path = third_party/MarketGPT
+	url = https://github.com/aaron-wheeler/MarketGPT.git
+	shallow = true

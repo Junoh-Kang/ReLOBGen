@@ -1,0 +1,11 @@
+schema_version: 1
+backbone:
+  checkpoint_directory: _checkpoints/model_35m_full/ref-first/checkpoints
+  checkpoint_step: 433305600  # final checkpoint of configs/model_35m_full.yaml
+selection_head: {}
+training:
+  max_train_samples: 10240000  # must be divisible by bsz (default 256)
+runtime: {}
+wandb: {}
+checkpoint:
+  directory: _checkpoints/model_35m_full/ref-first-selection-head

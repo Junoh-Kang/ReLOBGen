@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "relobgen"
+version = "0.1.0"
+description = "Research workflows for replayable limit-order-book message generation."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["PyYAML>=6"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["relobgen*"]

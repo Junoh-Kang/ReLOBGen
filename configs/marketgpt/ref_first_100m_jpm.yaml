@@ -1,0 +1,63 @@
+# 8,000 updates x 40 sequences. Checkpoint steps count sequences.
+schema_version: 1
+data:
+  dir_name: _datasets/LOBS5_LIVE_ORDER/JPM
+  dataset: lobster-prediction
+  message_preprocessing: live_order
+  book_representation: raw_l2
+  book_width: 41
+  tick_size: 100
+  train_date_from: '2025-01-02'
+  train_date_to: '2025-01-31'
+  train_days: 20
+  val_date_from: '2025-02-03'
+  val_date_to: '2025-02-07'
+  val_days: 5
+  market_start_s: 34200
+  market_end_s: 57600
+  max_sequences_per_file: null
+token:
+  factorization: reference_first
+model:
+  architecture: marketgpt
+  use_book_data: false
+  use_message_token_input: true
+  book_grid_levels: null
+  context_messages: 500
+  n_layers: 12
+  d_model: 768
+  n_heads: 12
+  ffn_multiple_of: 32
+training:
+  masking: next_token
+  bsz: 40
+  max_train_samples: 320000
+  warmup_ratio: 0.00625
+  lr_min: 6.0e-05
+  validate_every_train_samples: 2000
+  checkpoint_every_train_samples: 20000
+  val_num_messages: 100
+  ssm_lr_base: 0.001
+  lr_factor: 1.0
+  p_dropout: 0.0
+  weight_decay: 1.0e-05
+  opt_config: standard
+  dt_global: false
+runtime:
+  num_devices: 2
+  n_data_workers: 2
+  n_cache_files: 8
+  n_files_shuffle: 4
+  run_seed: 42
+  validation_subset_seed: 42
+  profile_stages: false
+  log_every_steps: 1
+wandb:
+  enabled: false
+  project: relobgen
+  entity: null
+  directory: _checkpoints/marketgpt_100m_jax/jpm/wandb
+checkpoint:
+  directory: _checkpoints/marketgpt_100m_jax/jpm/checkpoints
+  resume_from: null
+  resume_step: null

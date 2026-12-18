@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1312" height="406" viewBox="0 0 1312 406" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+  <title id="title">ReLOBGen versus LOBS5</title>
+  <desc id="desc">Correction or rejection rates, runtime per replayed message and LOB-Bench distance for GOOG and INTC in 500-message rollouts.</desc>
+  <rect width="1312" height="406" rx="16" fill="#f3f2f1"/>
+  <g transform="translate(33 35)">
+    <path d="M0 12Q0 0 12 0H390Q402 0 402 12V20H0Z" fill="#1f4e7a"/>
+    <rect y="6" width="402" height="303" rx="12" fill="#fff"/>
+    <rect x="21" y="25" width="90" height="28" rx="14" fill="#dce5ee"/>
+    <text x="32" y="45" fill="#1f4e7a" font-size="18" letter-spacing=".7" font-weight="700">Validity</text>
+    <g transform="translate(21 67) scale(.67)" font-family="Times New Roman, serif">
+      <text x="0" y="52" font-size="50" font-weight="800" fill="#1F4E7A">100%<tspan font-size="34"> replayable</tspan></text>
+      <text x="0" y="124" font-size="22" font-weight="700" fill="#4E4C4B">GOOG</text>
+      <rect x="88" y="92" width="314" height="26" rx="3" fill="#C9C6C6"/>
+      <text x="410" y="113" font-size="20" fill="#4E4C4B">39.2%</text>
+      <rect x="88" y="124" width="3" height="26" rx="3" fill="#1F4E7A"/>
+      <text x="99" y="145" font-size="20" fill="#4E4C4B">0%</text>
+      <text x="0" y="206" font-size="22" font-weight="700" fill="#4E4C4B">INTC</text>
+      <rect x="88" y="174" width="208" height="26" rx="3" fill="#C9C6C6"/>
+      <text x="304" y="195" font-size="20" fill="#4E4C4B">26%</text>
+      <rect x="88" y="206" width="3" height="26" rx="3" fill="#1F4E7A"/>
+      <text x="99" y="227" font-size="20" fill="#4E4C4B">0%</text>
+    </g>
+    <path d="M21 248H381" stroke="#dedede"/>
+    <text x="21" y="282" fill="#4e4c4b" font-size="19">Messages needing correction or rejection</text>
+  </g>
+  <g transform="translate(458 35)">
+    <path d="M0 12Q0 0 12 0H390Q402 0 402 12V20H0Z" fill="#1f4e7a"/>
+    <rect y="6" width="402" height="303" rx="12" fill="#fff"/>
+    <rect x="21" y="25" width="116" height="28" rx="14" fill="#dce5ee"/>
+    <text x="32" y="45" fill="#1f4e7a" font-size="18" letter-spacing=".7" font-weight="700">Efficiency</text>
+    <g transform="translate(21 67) scale(.67)" font-family="Times New Roman, serif">
+      <text x="0" y="52" font-size="50" font-weight="800" fill="#1F4E7A">2.7–3.6×<tspan font-size="34"> faster</tspan></text>
+      <text x="0" y="124" font-size="22" font-weight="700" fill="#4E4C4B">GOOG</text>
+      <rect x="88" y="92" width="155" height="26" rx="3" fill="#C9C6C6"/>
+      <text x="251" y="113" font-size="20" fill="#4E4C4B">602 ms</text>
+      <rect x="88" y="124" width="58" height="26" rx="3" fill="#1F4E7A"/>
+      <text x="154" y="145" font-size="20" fill="#4E4C4B">227 ms</text>
+      <text x="0" y="206" font-size="22" font-weight="700" fill="#4E4C4B">INTC</text>
+      <rect x="88" y="174" width="313" height="26" rx="3" fill="#C9C6C6"/>
+      <text x="409" y="195" font-size="20" fill="#4E4C4B">1216 ms</text>
+      <rect x="88" y="206" width="88" height="26" rx="3" fill="#1F4E7A"/>
+      <text x="184" y="227" font-size="20" fill="#4E4C4B">341 ms</text>
+    </g>
+    <path d="M21 248H381" stroke="#dedede"/>
+    <text x="21" y="282" fill="#4e4c4b" font-size="19">Runtime per replayed message</text>
+  </g>
+  <g transform="translate(883 35)">
+    <path d="M0 12Q0 0 12 0H390Q402 0 402 12V20H0Z" fill="#1f4e7a"/>
+    <rect y="6" width="402" height="303" rx="12" fill="#fff"/>
+    <rect x="21" y="25" width="141" height="28" rx="14" fill="#dce5ee"/>
+    <text x="32" y="45" fill="#1f4e7a" font-size="18" letter-spacing=".7" font-weight="700">Performance</text>
+    <g transform="translate(21 67) scale(.67)" font-family="Times New Roman, serif">
+      <text x="0" y="52" font-size="50" font-weight="800" fill="#1F4E7A">37–50%<tspan font-size="34"> lower distance</tspan></text>
+      <text x="0" y="124" font-size="22" font-weight="700" fill="#4E4C4B">GOOG</text>
+      <rect x="88" y="92" width="304" height="26" rx="3" fill="#C9C6C6"/>
+      <text x="400" y="113" font-size="20" fill="#4E4C4B">0.27</text>
+      <rect x="88" y="124" width="191" height="26" rx="3" fill="#1F4E7A"/>
+      <text x="287" y="145" font-size="20" fill="#4E4C4B">0.17</text>
+      <text x="0" y="206" font-size="22" font-weight="700" fill="#4E4C4B">INTC</text>
+      <rect x="88" y="174" width="248" height="26" rx="3" fill="#C9C6C6"/>
+      <text x="344" y="195" font-size="20" fill="#4E4C4B">0.22</text>
+      <rect x="88" y="206" width="124" height="26" rx="3" fill="#1F4E7A"/>
+      <text x="220" y="227" font-size="20" fill="#4E4C4B">0.11</text>
+    </g>
+    <path d="M21 248H381" stroke="#dedede"/>
+    <text x="21" y="282" fill="#4e4c4b" font-size="19">Distance to real data (LOB-Bench)</text>
+  </g>
+  <g font-size="19" fill="#4e4c4b">
+    <rect x="35" y="371" width="9" height="9" fill="#c9c6c6"/>
+    <text x="50" y="380">LOBS5 (baseline)</text>
+    <rect x="219" y="371" width="9" height="9" fill="#1f4e7a"/>
+    <text x="234" y="380">ReLOBGen</text>
+    <text x="351" y="380" fill="#787675">· 500-message rollouts on GOOG and INTC</text>
+  </g>
+</svg>

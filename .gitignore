@@ -1,0 +1,38 @@
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.mypy_cache/
+.venv/
+.venv-lobbench
+dist/
+build/
+
+# Local Codex state
+.codex/
+.claude/
+.scratch/
+
+# Local teaching workspace
+learning/
+
+# Local research workspace
+/docs/
+/AGENTS.md
+/CONTEXT.md
+
+# Runtime/model artifacts
+_datasets
+_datasets/
+_checkpoints
+_checkpoints/
+checkpoints
+checkpoints/
+_outputs
+_outputs/
+outputs
+outputs/
+wandb
+wandb/
+*.ckpt

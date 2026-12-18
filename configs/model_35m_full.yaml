@@ -1,0 +1,77 @@
+schema_version: 1
+data:
+  dir_name: _datasets/LOBS5_LIVE_ORDER/GOOG
+  dataset: lobster-prediction
+  message_preprocessing: live_order
+  book_representation: raw_l2
+  book_width: 41
+  tick_size: 100
+  train_date_from: "2025-01-02"
+  train_date_to: "2025-12-30"
+  train_days: 248
+  val_date_from: "2026-01-02"
+  val_date_to: "2026-01-15"
+  val_days: 10
+  market_start_s: 34200
+  market_end_s: 57600
+  max_sequences_per_file: null
+token:
+  factorization: reference_first
+model:
+  architecture: s5
+  use_book_data: true
+  use_message_token_input: true
+  book_grid_levels: 500
+  context_messages: 500
+  n_message_layers: 2
+  n_book_pre_layers: 1
+  n_book_post_layers: 1
+  n_layers: 12
+  d_model: 512
+  ssm_size_base: 512
+  blocks: 16
+  C_init: trunc_standard_normal
+  discretization: zoh
+  dt_min: 0.001
+  dt_max: 0.1
+  conj_sym: true
+  clip_eigs: true
+  bidirectional: true
+  mode: pool
+  activation_fn: half_glu1
+  prenorm: true
+  batchnorm: true
+  bn_momentum: 0.95
+training:
+  masking: causal
+  bsz: 512
+  max_train_samples: 433305600
+  warmup_ratio: 0.1
+  lr_min: 0.0
+  validate_every_train_samples: 2500000
+  checkpoint_every_train_samples: 2500000
+  val_num_messages: 1024
+  ssm_lr_base: 0.0005
+  lr_factor: 1.0
+  p_dropout: 0.0
+  weight_decay: 0.05
+  opt_config: standard
+  dt_global: false
+runtime:
+  num_devices: 8
+  n_data_workers: 2
+  n_cache_files: 8
+  n_files_shuffle: 4
+  run_seed: 42
+  validation_subset_seed: 42
+  profile_stages: false
+  log_every_steps: 100
+wandb:
+  enabled: false
+  project: relobgen
+  entity: null
+  directory: _checkpoints/model_35m_full/ref-first/wandb
+checkpoint:
+  directory: _checkpoints/model_35m_full/ref-first/checkpoints
+  resume_from: null
+  resume_step: null
